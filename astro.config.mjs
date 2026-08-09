@@ -6,8 +6,9 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://example.com',
-	integrations: [mdx(), sitemap()],
+    site: 'https://huiyunlv-beep.github.io',
+    base: '/my-blog',
+    integrations: [mdx(), sitemap()],
 	fonts: [
 		{
 			provider: fontProviders.local(),
